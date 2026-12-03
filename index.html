@@ -21,11 +21,9 @@
       --parchment-warm: #f5ebd4;
       --ink-forest: #102418;
     }
-
     * {
       box-sizing: border-box;
     }
-
     html, body {
       margin: 0;
       padding: 0;
@@ -38,15 +36,12 @@
       font-size: 21px;
       user-select: none;
     }
-
     .font-display {
       font-family: 'Playfair Display', Georgia, serif;
     }
-
     .font-serif-art {
       font-family: 'Cormorant Garamond', Georgia, serif;
     }
-
     /* ==================== LỚP NỀN RỪNG TRÀM & LỊCH SỬ ==================== */
     .nature-backdrop {
       position: fixed;
@@ -59,7 +54,6 @@
         linear-gradient(165deg, #07170e 0%, #0e2a1b 48%, #06130c 100%);
       pointer-events: none;
     }
-
     /* Tia nắng xuyên tán rừng tràm */
     .sunbeams {
       position: fixed;
@@ -75,12 +69,10 @@
       animation: beamSway 14s ease-in-out infinite alternate;
       pointer-events: none;
     }
-
     @keyframes beamSway {
       0% { transform: rotate(-3deg) scale(1); }
       100% { transform: rotate(3deg) scale(1.04); }
     }
-
     /* Họa tiết trống đồng & hoa sen chìm ở tâm nền */
     .heritage-mandala {
       position: fixed;
@@ -94,12 +86,10 @@
       pointer-events: none;
       animation: slowSpin 90s linear infinite;
     }
-
     @keyframes slowSpin {
       from { transform: translate(-50%, -50%) rotate(0deg); }
       to { transform: translate(-50%, -50%) rotate(360deg); }
     }
-
     /* Canvas lá tràm rơi & đom đóm */
     #nature-canvas {
       position: fixed;
@@ -109,7 +99,6 @@
       z-index: 4;
       pointer-events: none;
     }
-
     /* Thanh tiến trình trên cùng */
     #top-progress {
       position: fixed;
@@ -121,7 +110,6 @@
       z-index: 50;
       transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
-
     /* ==================== SÂN KHẤU SLIDE ==================== */
     #deck-stage {
       position: relative;
@@ -130,7 +118,6 @@
       z-index: 10;
       overflow: hidden;
     }
-
     .slide {
       position: absolute;
       inset: 0;
@@ -146,18 +133,15 @@
         transform 0.52s cubic-bezier(0.22, 1, 0.36, 1),
         visibility 0.52s;
     }
-
     .slide.exit-left {
       opacity: 0;
       transform: translateX(-54px) scale(0.97);
     }
-
     .slide.active {
       opacity: 1;
       visibility: visible;
       transform: translate(0, 0) scale(1);
     }
-
     /* Hiệu ứng chữ ánh kim hoành tráng cho Slide 1 & Slide 15 */
     .gold-metallic-text {
       background: linear-gradient(
@@ -171,7 +155,6 @@
       -webkit-text-fill-color: transparent;
       filter: drop-shadow(0 8px 28px rgba(0, 0, 0, 0.65));
     }
-
     /* Khung giấy sử liệu & sinh thái cho các slide nội dung */
     .parchment-panel {
       position: relative;
@@ -188,7 +171,6 @@
         inset 0 0 0 6px rgba(22, 61, 41, 0.08);
       padding: 26px 34px;
     }
-
     /* Khung tối kính mờ kiểu rừng sâu cho Slide 2, 3, 14 */
     .forest-glass-panel {
       position: relative;
@@ -203,20 +185,6 @@
       box-shadow: 0 28px 70px rgba(0, 0, 0, 0.6);
       padding: 26px 34px;
     }
-
-    /* Viền góc hoa văn di tích */
-    .corner-ornament {
-      position: absolute;
-      width: 26px;
-      height: 26px;
-      border-color: #d4a024;
-      pointer-events: none;
-    }
-    .corner-tl { top: 12px; left: 12px; border-top: 3px solid; border-left: 3px solid; border-top-left-radius: 8px; }
-    .corner-tr { top: 12px; right: 12px; border-top: 3px solid; border-right: 3px solid; border-top-right-radius: 8px; }
-    .corner-bl { bottom: 12px; left: 12px; border-bottom: 3px solid; border-left: 3px solid; border-bottom-left-radius: 8px; }
-    .corner-br { bottom: 12px; right: 12px; border-bottom: 3px solid; border-right: 3px solid; border-bottom-right-radius: 8px; }
-
     /* ==================== KHUNG ẢNH NGHỆ THUẬT (CHỈ SLIDE 4 -> 13) ==================== */
     .art-photo-box {
       position: relative;
@@ -234,7 +202,6 @@
       align-items: center;
       justify-content: center;
     }
-
     .art-photo-box img {
       width: 100%;
       height: 100%;
@@ -242,11 +209,9 @@
       display: block;
       transition: transform 0.6s ease;
     }
-
     .art-photo-box:hover img {
       transform: scale(1.03);
     }
-
     .photo-placeholder {
       position: absolute;
       inset: 0;
@@ -261,11 +226,9 @@
         linear-gradient(155deg, #0e291b, #1a442e 60%, #091d12);
       color: var(--gold-cream);
     }
-
     .photo-placeholder.hidden {
       display: none;
     }
-
     /* Nhãn huy hiệu nội dung */
     .section-pill {
       display: inline-flex;
@@ -280,7 +243,6 @@
       font-weight: 800;
       letter-spacing: 0.03em;
     }
-
     /* ==================== TRẮC NGHIỆM SLIDE 14 ==================== */
     .quiz-choice-btn {
       width: 100%;
@@ -299,28 +261,24 @@
       align-items: center;
       gap: 14px;
     }
-
     .quiz-choice-btn:hover {
       transform: translateX(6px);
       border-color: #f6d365;
       background: #ffffff;
       box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
     }
-
     .quiz-choice-btn.is-correct {
       background: linear-gradient(90deg, #15803d, #16a34a) !important;
       border-color: #bbf7d0 !important;
       color: #ffffff !important;
       box-shadow: 0 12px 28px rgba(22, 163, 74, 0.45);
     }
-
     .quiz-choice-btn.is-wrong {
       background: linear-gradient(90deg, #b91c1c, #dc2626) !important;
       border-color: #fecaca !important;
       color: #ffffff !important;
       box-shadow: 0 12px 28px rgba(220, 38, 38, 0.4);
     }
-
     /* ==================== THANH ĐIỀU KHIỂN DƯỚI CÙNG ==================== */
     #control-bar {
       position: relative;
@@ -335,7 +293,6 @@
       justify-content: space-between;
       gap: 14px;
     }
-
     .ctrl-btn {
       min-height: 48px;
       padding: 10px 20px;
@@ -349,16 +306,13 @@
       cursor: pointer;
       transition: transform 0.18s ease, box-shadow 0.2s ease, opacity 0.2s ease;
     }
-
     .ctrl-btn:hover:not(:disabled) {
       transform: translateY(-2px);
     }
-
     .ctrl-btn:disabled {
       opacity: 0.35;
       cursor: not-allowed;
     }
-
     @media (max-width: 900px) {
       .slide {
         padding: 14px;
@@ -382,7 +336,6 @@
   <!-- Các lớp nền Rừng Tràm & Lịch Sử -->
   <div class="nature-backdrop"></div>
   <div class="sunbeams"></div>
-
   <!-- Hoa văn Trống Đồng & Hoa Sen cách điệu chìm ở giữa -->
   <svg class="heritage-mandala" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <circle cx="200" cy="200" r="190" stroke="#f6d365" stroke-width="2" stroke-dasharray="8 6" />
@@ -401,16 +354,12 @@
       <polygon points="71,329 98,288 112,302" />
     </g>
   </svg>
-
   <!-- Thanh tiến trình -->
   <div id="top-progress" style="width: 6.66%;"></div>
-
   <!-- Canvas lá tràm rơi & ánh đom đóm -->
   <canvas id="nature-canvas"></canvas>
-
   <!-- Sân khấu 15 Slide -->
   <main id="deck-stage" aria-live="polite">
-
     <!-- ==================== SLIDE 1: MỞ ĐẦU ẤN TƯỢNG, ÍT CHỮ, KHÔNG KHUNG ẢNH ==================== -->
     <section class="slide active" data-slide="1">
       <div class="w-full max-w-6xl mx-auto text-center flex flex-col items-center justify-center px-4 py-8">
@@ -419,15 +368,12 @@
             TỔ 2
           </span>
         </div>
-
         <p class="font-display italic text-2xl sm:text-3xl md:text-4xl font-bold text-emerald-200 tracking-wide mb-3">
           Khu Di Tích Lịch Sử – Văn Hóa Quốc Gia
         </p>
-
         <h1 class="font-display font-black uppercase tracking-wider gold-metallic-text text-6xl sm:text-7xl md:text-8xl lg:text-9xl leading-none my-2">
           XẺO QUÝT
         </h1>
-
         <div class="flex items-center justify-center gap-4 my-6 w-full max-w-xl">
           <span class="h-[2px] flex-1 bg-gradient-to-r from-transparent to-[#d4a024]"></span>
           <span class="font-display text-3xl sm:text-4xl font-extrabold tracking-[0.2em] uppercase text-[#fff3c4]">
@@ -435,7 +381,6 @@
           </span>
           <span class="h-[2px] flex-1 bg-gradient-to-l from-transparent to-[#d4a024]"></span>
         </div>
-
         <button
           type="button"
           onclick="goToSlide(2)"
@@ -445,16 +390,10 @@
         </button>
       </div>
     </section>
-
-    <!-- ==================== SLIDE 2: 12 THÀNH VIÊN TỔ 2 (KHÔNG KHUNG ẢNH) ==================== -->
+    <!-- ==================== SLIDE 2: 14 THÀNH VIÊN TỔ 2 (KHÔNG KHUNG ẢNH) ==================== -->
     <section class="slide" data-slide="2">
       <div class="forest-glass-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
-        <div class="text-center mb-7">
+        <div class="text-center mb-5">
           <span class="inline-block px-5 py-1.5 rounded-full bg-emerald-900/90 border border-[#d4a024] text-[#f6d365] text-xl font-bold uppercase tracking-widest mb-2">
             Đội Ngũ Thực Hiện
           </span>
@@ -462,21 +401,14 @@
             Thành Viên Tổ 2
           </h2>
         </div>
-
-        <div id="members-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-          <!-- Render 12 thành viên -->
+        <div id="members-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5">
+          <!-- Render 14 thành viên -->
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 3: MỤC LỤC 10 NỘI DUNG (KHÔNG KHUNG ẢNH) ==================== -->
     <section class="slide" data-slide="3">
       <div class="forest-glass-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-[#d4a024]/40">
           <div>
             <span class="text-xl font-bold uppercase tracking-widest text-emerald-300">Hành Trình Khám Phá</span>
@@ -485,28 +417,20 @@
             </h2>
           </div>
         </div>
-
         <div id="toc-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
           <!-- Render 10 mục lục Slide 4..13 -->
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 4: MỤC 1 - GIỚI THIỆU CHUNG (CÓ ẢNH slide4.jpg) ==================== -->
     <section class="slide" data-slide="4">
       <div class="parchment-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
           <div class="lg:col-span-7 space-y-4">
             <span class="section-pill">Phần 1 • Tổng Quan Di Tích</span>
             <h2 class="font-display text-3xl sm:text-5xl font-black text-[#0b2216] leading-tight">
               Giới thiệu chung về Xẻo Quýt
             </h2>
-
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
               <div class="p-4 rounded-2xl bg-white/90 border-l-4 border-[#1b4332] shadow-sm text-xl leading-relaxed">
                 Là khu di tích lịch sử – sinh thái nổi tiếng của tỉnh Đồng Tháp.
@@ -522,7 +446,6 @@
               </div>
             </div>
           </div>
-
           <div class="lg:col-span-5 min-h-[300px] lg:min-h-[410px]">
             <div class="art-photo-box">
               <img src="slide4.png" alt="Giới thiệu chung về Xẻo Quýt" onload="onImgReady(this)" onerror="onImgMissing(this, 'slide4.jpg')" />
@@ -535,15 +458,9 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 5: MỤC 2 - VỊ TRÍ ĐỊA LÝ (CÓ ẢNH slide5.jpg - BỐ CỤC ĐẢO CỘT TRÁI) ==================== -->
     <section class="slide" data-slide="5">
       <div class="parchment-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
           <div class="lg:col-span-5 order-2 lg:order-1 min-h-[300px] lg:min-h-[410px]">
             <div class="art-photo-box">
@@ -554,13 +471,11 @@
               </div>
             </div>
           </div>
-
           <div class="lg:col-span-7 order-1 lg:order-2 space-y-4">
             <span class="section-pill">Phần 2 • Tọa Độ Địa Lý</span>
             <h2 class="font-display text-3xl sm:text-5xl font-black text-[#0b2216]">
               Vị trí địa lý của Xẻo Quýt
             </h2>
-
             <div class="space-y-3 text-xl sm:text-2xl leading-relaxed">
               <div class="flex items-center gap-4 p-3.5 rounded-2xl bg-emerald-900/10 border border-emerald-900/20">
                 <span class="w-11 h-11 rounded-xl bg-[#123322] text-[#f6d365] flex items-center justify-center font-black shrink-0">1</span>
@@ -587,29 +502,21 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 6: MỤC 3 - NGUỒN GỐC TÊN GỌI (CÓ ẢNH slide6.jpg) ==================== -->
     <section class="slide" data-slide="6">
       <div class="parchment-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
           <div class="lg:col-span-7 space-y-4">
             <span class="section-pill">Phần 3 • Phương Ngữ &amp; Truyền Thuyết</span>
             <h2 class="font-display text-3xl sm:text-5xl font-black text-[#0b2216]">
               Nguồn gốc tên gọi Xẻo Quýt
             </h2>
-
             <div class="p-4 rounded-2xl bg-gradient-to-r from-emerald-950 to-emerald-900 text-[#fcf8ee] border-l-8 border-[#52b788] shadow">
               <h3 class="text-2xl font-extrabold text-[#f6d365] mb-1">Ý nghĩa từ "Xẻo"</h3>
               <p class="text-xl leading-relaxed">
                 Trong phương ngữ Nam Bộ, "xẻo" dùng để chỉ một nhánh rạch nhỏ tự nhiên, thường nằm giữa những vùng đất trũng, sình lầy. Đây là cách gọi quen thuộc ở miền Tây, gắn liền với đặc trưng sông nước và kênh rạch.
               </p>
             </div>
-
             <div class="p-4 rounded-2xl bg-amber-100/85 border-2 border-[#d4a024] space-y-2">
               <h3 class="text-2xl font-extrabold text-[#78350f]">Nguồn gốc từ "Quýt"</h3>
               <p class="text-xl leading-relaxed text-[#102418]">
@@ -622,7 +529,6 @@
               </ul>
             </div>
           </div>
-
           <div class="lg:col-span-5 min-h-[300px] lg:min-h-[420px]">
             <div class="art-photo-box">
               <img src="slide6.png" alt="Nguồn gốc tên gọi Xẻo Quýt" onload="onImgReady(this)" onerror="onImgMissing(this, 'slide6.jpg')" />
@@ -635,22 +541,15 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 7: MỤC 4 - LỊCH SỬ HÌNH THÀNH (CÓ ẢNH slide7.jpg - BỐ CỤC TIMELINE DỌC) ==================== -->
     <section class="slide" data-slide="7">
       <div class="parchment-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
           <div class="lg:col-span-7 space-y-4">
             <span class="section-pill">Phần 4 • Dấu Mốc Lịch Sử</span>
             <h2 class="font-display text-3xl sm:text-5xl font-black text-[#0b2216]">
               Lịch sử hình thành khu di tích
             </h2>
-
             <div class="relative pl-6 border-l-4 border-[#d4a024] space-y-3 text-xl leading-relaxed">
               <div class="relative bg-white/90 p-3 rounded-xl border border-stone-300 shadow-sm">
                 <span class="font-extrabold text-[#78350f]">Trước năm 1960:</span> Vùng đất hoang vu, sình lầy, nhiều kênh rạch và cây cỏ.
@@ -669,7 +568,6 @@
               </div>
             </div>
           </div>
-
           <div class="lg:col-span-5 min-h-[300px] lg:min-h-[420px]">
             <div class="art-photo-box">
               <img src="slide7.png" alt="Lịch sử hình thành khu di tích" onload="onImgReady(this)" onerror="onImgMissing(this, 'slide7.jpg')" />
@@ -682,15 +580,9 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 8: MỤC 5 - VAI TRÒ KHÁNG CHIẾN (CÓ ẢNH slide8.jpg - ĐẢO CỘT) ==================== -->
     <section class="slide" data-slide="8">
       <div class="parchment-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
           <div class="lg:col-span-5 order-2 lg:order-1 min-h-[300px] lg:min-h-[410px]">
             <div class="art-photo-box">
@@ -701,13 +593,11 @@
               </div>
             </div>
           </div>
-
           <div class="lg:col-span-7 order-1 lg:order-2 space-y-4">
             <span class="section-pill">Phần 5 • Căn Cứ Chiến Lược</span>
             <h2 class="font-display text-3xl sm:text-5xl font-black text-[#0b2216]">
               Vai trò của Xẻo Quýt trong kháng chiến
             </h2>
-
             <ul class="space-y-3 text-xl sm:text-2xl leading-relaxed">
               <li class="p-3.5 rounded-2xl bg-white/95 border-l-8 border-[#b91c1c] shadow-sm">
                 Là căn cứ chiến lược của Tỉnh ủy Kiến Phong trong kháng chiến chống Mỹ.
@@ -729,22 +619,15 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 9: MỤC 6 - CĂN CỨ LÒNG DÂN (CÓ ẢNH slide9.jpg) ==================== -->
     <section class="slide" data-slide="9">
       <div class="parchment-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
           <div class="lg:col-span-7 space-y-4">
             <span class="section-pill">Phần 6 • Nghĩa Tình Quân Dân</span>
             <h2 class="font-display text-3xl sm:text-5xl font-black text-[#0b2216]">
               Xẻo Quýt – Căn cứ lòng dân
             </h2>
-
             <ul class="space-y-2.5 text-xl leading-relaxed">
               <li class="flex items-start gap-3">
                 <span class="text-[#b91c1c] font-black">♥</span>
@@ -763,13 +646,11 @@
                 <span>Tình cảm và sự hy sinh của nhân dân trở thành hậu phương vững chắc cho cách mạng.</span>
               </li>
             </ul>
-
             <blockquote class="p-4 rounded-2xl bg-gradient-to-r from-[#123322] to-[#1e4d34] text-[#fff3c4] border-2 border-[#d4a024] shadow-lg text-xl leading-relaxed">
               <strong class="text-[#f6d365] uppercase tracking-wide block mb-1">Thông điệp:</strong>
               “Sức mạnh của Xẻo Quýt không chỉ đến từ địa thế tự nhiên mà còn bắt nguồn từ sự đoàn kết, che chở của nhân dân.”
             </blockquote>
           </div>
-
           <div class="lg:col-span-5 min-h-[300px] lg:min-h-[420px]">
             <div class="art-photo-box">
               <img src="slide9.png" alt="Xẻo Quýt – Căn cứ lòng dân" onload="onImgReady(this)" onerror="onImgMissing(this, 'slide9.jpg')" />
@@ -782,22 +663,15 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 10: MỤC 7 - THIÊN NHIÊN & HỆ SINH THÁI (CÓ ẢNH slide10.jpg - BỐ CỤC 3 THẺ SINH THÁI) ==================== -->
     <section class="slide" data-slide="10">
       <div class="parchment-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
           <div class="lg:col-span-7 space-y-3.5">
             <span class="section-pill">Phần 7 • Rừng Tràm Đồng Tháp Mười</span>
             <h2 class="font-display text-3xl sm:text-5xl font-black text-[#0b2216]">
               Đặc điểm thiên nhiên và hệ sinh thái
             </h2>
-
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
               <div class="p-4 rounded-2xl bg-emerald-900/10 border-2 border-[#2d6a4f] space-y-1.5">
                 <h3 class="text-2xl font-extrabold text-[#123322]">Đặc điểm thiên nhiên</h3>
@@ -807,7 +681,6 @@
                   <li>• Cảnh quan nổi bật với rừng tràm, kênh rạch và dây leo xanh mát.</li>
                 </ul>
               </div>
-
               <div class="p-4 rounded-2xl bg-amber-900/10 border-2 border-[#d4a024] space-y-1.5">
                 <h3 class="text-2xl font-extrabold text-[#78350f]">Hệ sinh thái</h3>
                 <ul class="space-y-1.5 text-xl leading-snug">
@@ -817,12 +690,10 @@
                 </ul>
               </div>
             </div>
-
             <div class="p-3.5 rounded-2xl bg-[#123322] text-[#fff3c4] text-xl leading-relaxed">
               <strong class="text-[#f6d365]">Giá trị:</strong> Góp phần bảo tồn đa dạng sinh học và duy trì cảnh quan thiên nhiên vùng Đồng Tháp Mười.
             </div>
           </div>
-
           <div class="lg:col-span-5 min-h-[300px] lg:min-h-[420px]">
             <div class="art-photo-box">
               <img src="slide10.png" alt="Đặc điểm thiên nhiên và hệ sinh thái" onload="onImgReady(this)" onerror="onImgMissing(this, 'slide10.jpg')" />
@@ -835,15 +706,9 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 11: MỤC 8 - CÔNG TRÌNH LỊCH SỬ (CÓ ẢNH slide11.jpg - ĐẢO CỘT) ==================== -->
     <section class="slide" data-slide="11">
       <div class="parchment-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
           <div class="lg:col-span-5 order-2 lg:order-1 min-h-[300px] lg:min-h-[420px]">
             <div class="art-photo-box">
@@ -854,13 +719,11 @@
               </div>
             </div>
           </div>
-
           <div class="lg:col-span-7 order-1 lg:order-2 space-y-3.5">
             <span class="section-pill">Phần 8 • Dấu Tích Căn Cứ</span>
             <h2 class="font-display text-3xl sm:text-5xl font-black text-[#0b2216]">
               Các công trình, hiện vật lịch sử tiêu biểu
             </h2>
-
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xl leading-snug">
               <div class="p-3.5 rounded-2xl bg-white/95 border border-stone-300">
                 <strong class="text-[#123322] block">Hội trường Tỉnh ủy</strong>
@@ -882,7 +745,6 @@
                 <strong class="text-[#123322]">Công sự chiến đấu:</strong> Lưu giữ dấu tích phòng thủ của căn cứ.
               </div>
             </div>
-
             <div class="p-3.5 rounded-2xl bg-amber-100 border-l-8 border-[#92400e] text-xl">
               <strong>Ý nghĩa:</strong> Những công trình này góp phần tái hiện cuộc sống và hoạt động cách mạng gian khổ của quân dân ta.
             </div>
@@ -890,22 +752,15 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 12: MỤC 9 - GIÁ TRỊ LỊCH SỬ, VĂN HÓA, DU LỊCH (CÓ ẢNH slide12.jpg) ==================== -->
     <section class="slide" data-slide="12">
       <div class="parchment-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
           <div class="lg:col-span-7 space-y-3.5">
             <span class="section-pill">Phần 9 • Giá Trị Trường Tồn</span>
             <h2 class="font-display text-3xl sm:text-5xl font-black text-[#0b2216]">
               Giá trị lịch sử, văn hóa và du lịch
             </h2>
-
             <div class="space-y-2.5 text-xl leading-relaxed">
               <div class="p-3 rounded-2xl bg-white/95 border border-emerald-200">
                 <strong class="text-[#123322]">• Giá trị lịch sử:</strong> Lưu giữ dấu tích căn cứ cách mạng Tỉnh ủy Kiến Phong trong kháng chiến chống Mỹ.
@@ -924,7 +779,6 @@
               </div>
             </div>
           </div>
-
           <div class="lg:col-span-5 min-h-[300px] lg:min-h-[420px]">
             <div class="art-photo-box">
               <img src="slide12.png" alt="Giá trị lịch sử, văn hóa và du lịch" onload="onImgReady(this)" onerror="onImgMissing(this, 'slide12.jpg')" />
@@ -937,15 +791,9 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 13: MỤC 10 - THAM QUAN & BẢO TỒN (CÓ ẢNH slide13.jpg - ĐẢO CỘT) ==================== -->
     <section class="slide" data-slide="13">
       <div class="parchment-panel">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
           <div class="lg:col-span-5 order-2 lg:order-1 min-h-[300px] lg:min-h-[420px]">
             <div class="art-photo-box">
@@ -956,13 +804,11 @@
               </div>
             </div>
           </div>
-
           <div class="lg:col-span-7 order-1 lg:order-2 space-y-4">
             <span class="section-pill">Phần 10 • Trải Nghiệm &amp; Bảo Tồn</span>
             <h2 class="font-display text-3xl sm:text-5xl font-black text-[#0b2216]">
               Hoạt động tham quan và công tác bảo tồn
             </h2>
-
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div class="p-4 rounded-2xl bg-[#123322] text-[#fcf8ee] border-2 border-[#52b788] space-y-2">
                 <h3 class="text-2xl font-extrabold text-[#f6d365]">Hoạt động tham quan</h3>
@@ -973,7 +819,6 @@
                   <li>• Trải nghiệm cảnh quan và văn hóa sông nước miền Tây.</li>
                 </ul>
               </div>
-
               <div class="p-4 rounded-2xl bg-amber-100/90 text-[#102418] border-2 border-[#d4a024] space-y-2">
                 <h3 class="text-2xl font-extrabold text-[#78350f]">Công tác bảo tồn</h3>
                 <ul class="space-y-2 text-xl leading-snug">
@@ -988,15 +833,9 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 14: ĐÚNG 3 CÂU HỎI TƯƠNG TÁC (KHÔNG KHUNG ẢNH) ==================== -->
     <section class="slide" data-slide="14">
       <div class="forest-glass-panel max-w-5xl">
-        <div class="corner-ornament corner-tl"></div>
-        <div class="corner-ornament corner-tr"></div>
-        <div class="corner-ornament corner-bl"></div>
-        <div class="corner-ornament corner-br"></div>
-
         <div class="flex flex-wrap items-center justify-between gap-4 pb-4 mb-5 border-b border-[#d4a024]/40">
           <div>
             <span class="text-xl font-bold uppercase tracking-widest text-emerald-300">Tương Tác Cùng Cả Lớp</span>
@@ -1004,58 +843,48 @@
               Thử Tài Kiến Thức Xẻo Quýt (3 Câu Hỏi)
             </h2>
           </div>
-
           <div id="quiz-tabs" class="flex items-center gap-2.5">
             <!-- 3 nút chuyển Câu 1, Câu 2, Câu 3 -->
           </div>
         </div>
-
         <div class="space-y-5">
           <div class="p-5 rounded-2xl bg-emerald-950/90 border border-[#d4a024]/60">
             <p id="quiz-question-text" class="text-2xl sm:text-3xl font-extrabold text-[#fff3c4] leading-snug">
               <!-- Nội dung câu hỏi -->
             </p>
           </div>
-
           <div id="quiz-options-container" class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
             <!-- 4 phương án A, B, C, D -->
           </div>
-
           <div id="quiz-result-banner" class="hidden p-4 rounded-2xl text-xl font-bold leading-relaxed border-2">
             <!-- Thông báo Đúng / Sai -->
           </div>
         </div>
       </div>
     </section>
-
     <!-- ==================== SLIDE 15: THANKS HOÀNH TRÁNG, ÍT CHỮ, KHÔNG KHUNG ẢNH ==================== -->
     <section class="slide" data-slide="15">
       <div class="w-full max-w-5xl mx-auto text-center flex flex-col items-center justify-center px-4 py-8">
         <h2 class="font-display font-black uppercase tracking-[0.12em] gold-metallic-text text-7xl sm:text-8xl md:text-9xl leading-none select-none">
           THANKS
         </h2>
-
         <div class="flex items-center justify-center gap-4 my-6 w-full max-w-lg">
           <span class="h-[2px] flex-1 bg-gradient-to-r from-transparent to-[#d4a024]"></span>
           <span class="text-[#f6d365] text-2xl">✦</span>
           <span class="h-[2px] flex-1 bg-gradient-to-l from-transparent to-[#d4a024]"></span>
         </div>
-
         <p class="font-display text-2xl sm:text-4xl font-bold text-[#fff3c4] leading-relaxed">
           Tổ 2 xin chân thành cảm ơn Thầy và các bạn đã lắng nghe!
         </p>
       </div>
     </section>
-
   </main>
-
   <!-- Thanh điều khiển trình chiếu -->
   <footer id="control-bar">
     <button type="button" id="prev-btn" onclick="prevSlide()" class="ctrl-btn bg-emerald-950 text-[#fff3c4] border border-[#d4a024]/60">
       <span>←</span>
       <span>Trước</span>
     </button>
-
     <div class="flex items-center gap-3">
       <button type="button" onclick="goToSlide(1)" class="hidden sm:inline-flex ctrl-btn bg-emerald-950/80 text-emerald-200 border border-emerald-700 text-lg">
         Mở đầu
@@ -1067,7 +896,6 @@
         Mục lục
       </button>
     </div>
-
     <div class="flex items-center gap-2.5">
       <button type="button" onclick="toggleFullscreen()" class="ctrl-btn bg-amber-500/20 text-[#f6d365] border border-[#d4a024]" title="Toàn màn hình">
         <span>⛶</span>
@@ -1079,9 +907,8 @@
       </button>
     </div>
   </footer>
-
   <script>
-    // ==================== DỮ LIỆU 12 THÀNH VIÊN TỔ 2 ====================
+    // ==================== DỮ LIỆU 14 THÀNH VIÊN TỔ 2 ====================
     const MEMBERS = [
       "Chấn Hưng",
       "Hoàng Thái",
@@ -1094,9 +921,10 @@
       "Thanh vũ",
       "Lăng Tường Vy",
       "Nguyễn Tường Vy",
-      "Thái Tường Vy"
+      "Thái Tường Vy",
+      "Hữu Nghiêm",
+      "Văn Hiền"
     ];
-
     // ==================== MỤC LỤC 10 NỘI DUNG (SLIDE 4 -> 13) ====================
     const TOPICS = [
       "Giới thiệu chung về Xẻo Quýt",
@@ -1110,7 +938,6 @@
       "Giá trị lịch sử, văn hóa và du lịch",
       "Hoạt động tham quan và công tác bảo tồn"
     ];
-
     // ==================== ĐÚNG 3 CÂU HỎI TRẮC NGHIỆM (ĐÁP ÁN C LUÔN ĐÚNG) ====================
     const QUIZ_DATA = [
       {
@@ -1147,21 +974,27 @@
         explanation: "Tuyệt vời! Năm 1992, Xẻo Quýt được công nhận là Di tích lịch sử – văn hóa cấp quốc gia."
       }
     ];
-
     // ==================== RENDER THÀNH VIÊN & MỤC LỤC ====================
     function renderMembers() {
       const grid = document.getElementById("members-grid");
       if (!grid) return;
-      grid.innerHTML = MEMBERS.map((name, idx) => `
-        <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-emerald-950/85 border border-[#d4a024]/50 shadow-md hover:border-[#f6d365] transition">
-          <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#d4a024] to-[#f6d365] text-[#081a10] font-black text-xl flex items-center justify-center shrink-0">
-            ${idx + 1}
-          </span>
-          <span class="text-xl sm:text-2xl font-bold text-[#fff3c4] leading-tight">${name}</span>
-        </div>
-      `).join("");
+      grid.innerHTML = MEMBERS.map((name, idx) => {
+        let extraPositionClass = "";
+        if (idx === 12) {
+          extraPositionClass = "lg:col-start-2";
+        } else if (idx === 13) {
+          extraPositionClass = "lg:col-start-3";
+        }
+        return `
+          <div class="${extraPositionClass} flex items-center gap-3.5 p-3.5 rounded-2xl bg-emerald-950/85 border border-[#d4a024]/50 shadow-md hover:border-[#f6d365] transition">
+            <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#d4a024] to-[#f6d365] text-[#081a10] font-black text-xl flex items-center justify-center shrink-0">
+              ${idx + 1}
+            </span>
+            <span class="text-xl sm:text-2xl font-bold text-[#fff3c4] leading-tight">${name}</span>
+          </div>
+        `;
+      }).join("");
     }
-
     function renderTOC() {
       const grid = document.getElementById("toc-grid");
       if (!grid) return;
@@ -1184,18 +1017,15 @@
         `;
       }).join("");
     }
-
     // ==================== LOGIC 3 CÂU TRẮC NGHIỆM (SLIDE 14) ====================
     let activeQuiz = 0;
     const userAnswers = [null, null, null];
-
     function renderQuizUI() {
       const tabs = document.getElementById("quiz-tabs");
       const qText = document.getElementById("quiz-question-text");
       const optionsBox = document.getElementById("quiz-options-container");
       const banner = document.getElementById("quiz-result-banner");
       if (!tabs || !qText || !optionsBox || !banner) return;
-
       tabs.innerHTML = QUIZ_DATA.map((_, idx) => {
         const selected = idx === activeQuiz;
         const answered = userAnswers[idx] !== null;
@@ -1215,11 +1045,9 @@
           </button>
         `;
       }).join("");
-
       const currentQ = QUIZ_DATA[activeQuiz];
       const chosen = userAnswers[activeQuiz];
       qText.textContent = currentQ.question;
-
       optionsBox.innerHTML = currentQ.options.map((opt, idx) => {
         let stateClass = "";
         let mark = "";
@@ -1243,7 +1071,6 @@
           </button>
         `;
       }).join("");
-
       if (chosen !== null) {
         const isCorrect = chosen === currentQ.correctIndex;
         banner.classList.remove("hidden");
@@ -1260,34 +1087,28 @@
         banner.innerHTML = "";
       }
     }
-
     function switchQuiz(idx) {
       activeQuiz = idx;
       renderQuizUI();
     }
-
     function pickQuizOption(optIdx) {
       userAnswers[activeQuiz] = optIdx;
       renderQuizUI();
     }
-
     // ==================== XỬ LÝ ẢNH SLIDE 4 -> 13 ====================
     function onImgReady(imgEl) {
       const file = imgEl.getAttribute("src");
       const ph = document.querySelector(`.photo-placeholder[data-img-name="${file}"]`);
       if (ph) ph.classList.add("hidden");
     }
-
     function onImgMissing(imgEl, file) {
       imgEl.style.display = "none";
       const ph = document.querySelector(`.photo-placeholder[data-img-name="${file}"]`);
       if (ph) ph.classList.remove("hidden");
     }
-
     // ==================== ĐIỀU HƯỚNG 15 SLIDE ====================
     const TOTAL_SLIDES = 15;
     let currentSlide = 1;
-
     function syncSlideDisplay(prevNum = null) {
       document.querySelectorAll(".slide").forEach((el) => {
         const sNum = Number(el.getAttribute("data-slide"));
@@ -1298,19 +1119,15 @@
           el.classList.add("exit-left");
         }
       });
-
       const counter = document.getElementById("slide-counter");
       if (counter) counter.textContent = `Slide ${currentSlide} / ${TOTAL_SLIDES}`;
-
       const progress = document.getElementById("top-progress");
       if (progress) progress.style.width = `${(currentSlide / TOTAL_SLIDES) * 100}%`;
-
       const prevBtn = document.getElementById("prev-btn");
       const nextBtn = document.getElementById("next-btn");
       if (prevBtn) prevBtn.disabled = currentSlide <= 1;
       if (nextBtn) nextBtn.disabled = currentSlide >= TOTAL_SLIDES;
     }
-
     function goToSlide(num) {
       const target = Math.max(1, Math.min(TOTAL_SLIDES, Number(num)));
       if (target === currentSlide) return;
@@ -1318,15 +1135,12 @@
       currentSlide = target;
       syncSlideDisplay(old);
     }
-
     function nextSlide() {
       if (currentSlide < TOTAL_SLIDES) goToSlide(currentSlide + 1);
     }
-
     function prevSlide() {
       if (currentSlide > 1) goToSlide(currentSlide - 1);
     }
-
     function toggleFullscreen() {
       try {
         if (!document.fullscreenElement) {
@@ -1336,7 +1150,6 @@
         }
       } catch (e) {}
     }
-
     document.addEventListener("keydown", (e) => {
       if (e.key === "ArrowRight" || e.key === "PageDown") {
         e.preventDefault();
@@ -1346,7 +1159,6 @@
         prevSlide();
       }
     });
-
     // ==================== HIỆU ỨNG LÁ TRÀM RƠI & ĐOM ĐÓM RỪNG TRÀM ====================
     function startNatureCanvas() {
       const canvas = document.getElementById("nature-canvas");
@@ -1354,19 +1166,16 @@
       const ctx = canvas.getContext("2d");
       let w = (canvas.width = window.innerWidth);
       let h = (canvas.height = window.innerHeight);
-
       window.addEventListener("resize", () => {
         w = canvas.width = window.innerWidth;
         h = canvas.height = window.innerHeight;
       });
-
       const leafPalette = [
         "rgba(82, 183, 136, 0.72)",
         "rgba(116, 198, 157, 0.65)",
         "rgba(246, 211, 101, 0.72)",
         "rgba(212, 160, 36, 0.65)"
       ];
-
       // Lá tràm thon dài đặc trưng
       const leaves = Array.from({ length: 24 }, () => ({
         x: Math.random() * w,
@@ -1381,7 +1190,6 @@
         spin: (Math.random() - 0.5) * 0.035,
         color: leafPalette[Math.floor(Math.random() * leafPalette.length)]
       }));
-
       // Đom đóm ánh vàng bay lững lờ trong rừng tràm
       const fireflies = Array.from({ length: 18 }, () => ({
         x: Math.random() * w,
@@ -1391,10 +1199,8 @@
         vy: -0.2 - Math.random() * 0.35,
         glowPhase: Math.random() * Math.PI * 2
       }));
-
       function renderFrame() {
         ctx.clearRect(0, 0, w, h);
-
         // Vẽ đom đóm
         for (const f of fireflies) {
           f.x += f.vx;
@@ -1403,7 +1209,6 @@
           if (f.y < -15) { f.y = h + 15; f.x = Math.random() * w; }
           if (f.x < -15) f.x = w + 15;
           if (f.x > w + 15) f.x = -15;
-
           const alpha = 0.25 + 0.55 * (0.5 + 0.5 * Math.sin(f.glowPhase));
           ctx.save();
           ctx.beginPath();
@@ -1414,19 +1219,16 @@
           ctx.fill();
           ctx.restore();
         }
-
         // Vẽ lá tràm rơi
         for (const l of leaves) {
           l.y += l.vy;
           l.phase += l.freq;
           l.angle += l.spin;
           const xPos = l.x + Math.sin(l.phase) * l.amp;
-
           if (l.y > h + 30) {
             l.y = -25;
             l.x = Math.random() * w;
           }
-
           ctx.save();
           ctx.translate(xPos, l.y);
           ctx.rotate(l.angle);
@@ -1434,7 +1236,6 @@
           ctx.beginPath();
           ctx.ellipse(0, 0, l.len, l.wid, 0, 0, Math.PI * 2);
           ctx.fill();
-
           ctx.strokeStyle = "rgba(255, 250, 230, 0.35)";
           ctx.lineWidth = 0.9;
           ctx.beginPath();
@@ -1443,13 +1244,10 @@
           ctx.stroke();
           ctx.restore();
         }
-
         requestAnimationFrame(renderFrame);
       }
-
       renderFrame();
     }
-
     window.addEventListener("DOMContentLoaded", () => {
       renderMembers();
       renderTOC();
